@@ -1,0 +1,42 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+
+    /* Center everything */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #FFF;
+}
+
+/* The game canvas */
+#board {
+    background-image: url("./flappybirdbg.png");
+    background-size: cover;
+    background-position: center;
+    border: none;               /* removed border */
+    border-radius: 0;           /* removed rounded corners */
+    display: none;
+}
+
+/* Play Button */
+#playBtn {
+    padding: 18px 40px;
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+    background: #ff7b00;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: 0.2s;
+}
+
+#playBtn:hover {
+    background: #ff9500;
+    transform: scale(1.05);
+}
